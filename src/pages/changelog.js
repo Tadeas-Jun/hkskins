@@ -8,6 +8,18 @@ const Changelog = () => {
       <p>This page documents the changes to the website and the collection. To see skins, <Link to="/">go back home</Link>.</p>
       <hr />
 
+      <h2>v1.3.3 (2026-08-06)</h2>
+      <ul>
+        <li><strong>New non-character skins:</strong></li>
+        <ol>
+          <li>Wingmould and Spikes and Buzzsaw by Oria</li>
+        </ol>
+        <li><strong>Minor changes:</strong></li>
+        <ul>
+          <li>Streamlined the new version release process for future convenience</li>
+        </ul>
+      </ul>
+
       <h2>v1.3.2 (2026-07-03)</h2>
       <ul>
         <li><strong>Minor changes:</strong></li>
