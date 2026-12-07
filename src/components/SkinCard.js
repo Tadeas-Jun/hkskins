@@ -28,7 +28,7 @@ const SkinCard = props => {
 				</div>
 			</IconContext.Provider>
 			<div className='preview-container'>
-				<img src={ props.image } />
+				<img src={ props.image } alt='' loading='lazy' />
 			</div>
 			<div className="text-container">
 				<h3>{hasSourceLink ? <a href={props.source} data-umami-event="skin-click" data-umami-event-skin={nameToId(props.name, props.author)} target='_blank' rel="noreferrer" title='Download skin'>{props.name}</a> : props.name}</h3>

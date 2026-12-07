@@ -8,6 +8,25 @@ const Changelog = () => {
       <p>This page documents the changes to the website and the collection. To see skins, <Link to="/">go back home</Link>.</p>
       <hr />
 
+      <h2>v2026.9 (2026-12-07)</h2>
+      <ul>
+        <li><strong>New Hornet skins:</strong></li>
+        <ol>
+          <li>NightmareHornet by MorningRain</li>
+          <li>Wisp Hornet by GreenAnanas</li>
+        </ol>
+        <li><strong>Fixed issues:</strong></li>
+        <ul>
+          <li>Fixed dead link on Hotline Miami Jacket by Coqiy05</li>
+          <li>Changed link to a stable version for Widow Weavers by Aida Camelia</li>
+        </ul>
+        <li><strong>Minor changes:</strong></li>
+        <ul>
+          <li>Changed the version numbering schema</li>
+          <li>Improved image loading</li>
+        </ul>
+      </ul>
+
       <h2>v1.3.3 (2026-08-06)</h2>
       <ul>
         <li><strong>New non-character skins:</strong></li>
